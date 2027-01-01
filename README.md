@@ -2,7 +2,7 @@
 
 Der Blog verwendet Hugo Extended 0.174.0 und LoveIt 0.4.5 als Git-Submodul.
 Für das eigene Farbschema in `assets/css/_custom.scss` muss Dart Sass
-(bei GitHub Pages Version 1.97.3) als `sass` im PATH verfügbar sein.
+(bei GitHub Pages Version 2.3.0) als `sass` im PATH verfügbar sein.
 
 ## Lokale Vorschau
 
