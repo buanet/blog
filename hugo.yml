@@ -84,7 +84,7 @@ params:
     xing: Andre_Germann3
   page:
     lightbox: true
-    share: [X, Facebook, Reddit]
+    share: []
     comment:
       type: utterances
       enable: true

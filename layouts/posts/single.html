@@ -99,6 +99,10 @@
         <div data-pagefind-ignore>{{- partial "single/footer.html" . -}}</div>
 
         {{- /* Comment */ -}}
+        {{- /* LoveIt disables comments in development. Preview the same opt-in on posts. */ -}}
+        {{- if and hugo.IsServer (eq hugo.Environment "development") -}}
+            {{- .Scratch.Set "comment" (partial "function/comment.html" .) -}}
+        {{- end -}}
         <div data-pagefind-ignore>{{- partial "comment.html" . -}}</div>
     </article>
 {{- end -}}

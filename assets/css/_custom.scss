@@ -172,3 +172,61 @@ div.author-info h1{
     font-size: 1.5em;
     margin: 5px 0px;
 }
+
+#comments:has(.comment-notice) {
+    padding-top: 2rem;
+}
+
+.comment-notice {
+    text-align: center;
+    border-top: 1px solid var(--table-border-color);
+    padding: 1rem;
+
+    p {
+        max-width: 76ch;
+        text-wrap: balance;
+        margin: 0 auto 1rem;
+    }
+
+    label {
+        display: flex;
+        align-items: baseline;
+        gap: .6rem;
+        width: fit-content;
+        margin: 1.25rem auto 1rem;
+        text-align: left;
+        cursor: pointer;
+    }
+
+    input[type="checkbox"] {
+        flex: none;
+        width: 1em;
+        height: 1em;
+        margin: 0;
+        font: inherit;
+        accent-color: #1767aa;
+    }
+
+    button {
+        font: inherit;
+        font-weight: 600;
+        color: white;
+        background: #1767aa;
+        border: 1px solid transparent;
+        border-radius: .4rem;
+        padding: .6rem 1rem;
+        cursor: pointer;
+
+        &:enabled:hover, &:focus-visible {
+            background: #10538b;
+        }
+
+        &:disabled {
+            color: inherit;
+            background: transparent;
+            border-color: currentColor;
+            opacity: .6;
+            cursor: not-allowed;
+        }
+    }
+}
