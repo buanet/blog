@@ -12,6 +12,10 @@ export default function initComments(theme, systems) {
     const info = document.createElement('p');
     info.id = 'comment-privacy';
     info.textContent = 'Die Kommentarfunktion ist über die externen Dienste Utterances und GitHub eingebunden. Damit die Kommentare geladen und angezeigt werden können, muss dein Browser Daten wie deine IP-Adresse an diese Dienste übermitteln.';
+    const privacy = document.createElement('a');
+    privacy.href = '/datenschutz/#kommentare';
+    privacy.textContent = 'Datenschutz bei Kommentaren';
+    info.append(' ', privacy);
     const label = document.createElement('label');
     const consent = document.createElement('input');
     consent.type = 'checkbox';

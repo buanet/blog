@@ -127,18 +127,20 @@ header .logo {
     padding: 4rem 0 2rem;
 }
 
-// external Link icon
-a[href^="http"]:not([href^="{{ (urls.Parse .Page.Permalink).Scheme }}://{{ (urls.Parse .Page.Permalink).Host }}"]):not(.no-external-icon)::after {
-    font-family: "Font Awesome 5 Free"; 
-    font-weight: 600; 
-    font-size: 0.8em;
-    padding-left: 0.3em;
-    color: $ColorMain3;
-    content: "\f08e";
+.home[data-home=posts] {
+    padding-bottom: 0;
 }
-// remove icon on social links
-div.links a::after {
-    display: none;
+
+footer.footer {
+    height: auto;
+    padding-bottom: 1.5rem;
+}
+
+// External links in articles and the footer
+:is(.content, .footer) a:is([href^="https://"], [href^="http://"]):not([href^="https://blog.buanet.de/"], .no-external-icon, .lightbox-link)::after {
+    content: "↗" / "";
+    font: 0.9em system-ui, sans-serif;
+    margin-inline-start: .2em;
 }
 
 // author card

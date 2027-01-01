@@ -56,12 +56,12 @@ params:
       typeit: false
   footer:
     enable: true
-    custom: '<a href="https://github.com/buanet/blog">Hosted on GitHub</a> | <a href="/impressum">Impressum</a>'
+    custom: '<a href="https://github.com/buanet/blog">Hosted on GitHub</a> | <a href="/impressum/">Impressum</a> | <a href="/datenschutz/">Datenschutz</a>'
     hugo: false
     copyright: true
     author: true
     since: 2022
-    license: '<a href="/license">MIT License</a>'
+    license: '<a href="/license/">Lizenzen</a>'
   home:
     rss: 10
     profile:

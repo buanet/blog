@@ -47,3 +47,14 @@ Der Lauf lässt sich unter „Hugo auf GitHub Pages“ mit der Option
 HTTP 404 und 410 lassen die Prüfung fehlschlagen. Andere Fehler wie
 Zeitüberschreitungen oder Zugriffssperren erscheinen zur manuellen Prüfung
 im Protokoll. Externe Sprungmarken werden nicht geprüft.
+
+## Lizenzen
+
+- Eigener Quellcode, Skripte und Codebeispiele stehen unter [MIT](LICENSE).
+- Eigene Beiträge und Abbildungen stehen grundsätzlich unter [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.de).
+- Profilbild, Logos und fremde Inhalte sind von dieser Freigabe ausgenommen.
+  Bereits erteilte MIT-Nutzungsrechte bleiben bestehen.
+
+Die [Lizenzseite](content/license.md) enthält den genauen Umfang und die
+Drittanbieterhinweise. Bei Theme-Updates die ausgelieferten Bibliotheken mit
+`themes/LoveIt/assets/lib/VERSION.md` abgleichen und die Hinweise aktualisieren.

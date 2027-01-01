@@ -4,7 +4,7 @@ subtitle: 'aka #ersterpost #wasistdashiereigentlich'
 description: 'Ein kurzes Into zu meinem neuen Blog, der sich mit Docker im Smarthome auseinandersetzen wird.'
 summary: 'Nachdem mir die alte Website mit Wordpress zu schwerfällig geworden ist, und ich die Entscheidung getroffen habe meine Tutorials komplett von meine Projekten und deren Dokus zu lösen, habe ich mich auf die Suche nach einem neuen Konzept begeben. Herausgekommen ist nun doch (wieder) ein Blog...'
 date: 2023-02-01T00:00:00+01:00
-lastmod: ''
+lastmod: 2027-01-01
 draft: false
 featuredImage: /img/posts/2023-02-01_header.png
 
@@ -25,8 +25,9 @@ Das schließt auch die bereits existierenden Tutorials von meiner alten Website 
 
 ## Dieser Blog
 
-Bei diesem Blog handelt es sich um einen privaten Blog. Alle Inhalte veröffentliche ich mit Hinweis auf die [MIT Lizenz](/license). Falls ihr also meine Inhalte verwerten wollt, steht euch hier nichts im Wege. Ich erwarte lediglich einen entsprechenden Quellverweis.
-Des Weiteren übernehme ich natürlich auch keinerlei Haftung für Anleitungen und Tutorials die ich euch hier kostenfrei bereit stelle.
+Dieser Blog ist ein privates Hobbyprojekt. Wenn euch meine Anleitungen bei euren eigenen Projekten helfen, dürft ihr sie gerne weiterverwenden.
+
+**Update vom 1. Januar 2027:** Für meine Texte und eigenen Grafiken gilt jetzt CC BY 4.0, für meinen Code weiterhin die MIT-Lizenz. Bereits erteilte MIT-Nutzungsrechte bleiben bestehen. Auf der [Lizenzseite](/license/) findet ihr die Bedingungen, Ausnahmen und ein Beispiel für die Quellenangabe.
 
 ## Hinter den Kulissen
 
