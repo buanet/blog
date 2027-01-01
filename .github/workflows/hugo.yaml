@@ -4,7 +4,14 @@ on:
   push:
     branches: [main]
   pull_request:
+  schedule:
+    - cron: '23 5 * * 2'
   workflow_dispatch:
+    inputs:
+      check_external:
+        description: Externe Links prüfen, ohne zu veröffentlichen
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -32,13 +39,22 @@ jobs:
 
       - run: hugo --minify --panicOnWarning
 
+      - name: Interne Links und Sprungmarken prüfen
+        if: github.event_name != 'schedule' && !inputs.check_external
+        run: python3 scripts/check_links.py public
+
+      - name: Externe Links prüfen
+        if: github.event_name == 'schedule' || inputs.check_external
+        timeout-minutes: 12
+        run: python3 scripts/check_links.py public --external
+
       - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
-        if: github.ref == 'refs/heads/main'
+        if: github.ref == 'refs/heads/main' && github.event_name != 'schedule' && !inputs.check_external
         with:
           path: ./public
 
   deploy:
-    if: github.ref == 'refs/heads/main'
+    if: github.ref == 'refs/heads/main' && github.event_name != 'schedule' && !inputs.check_external
     needs: build
     runs-on: ubuntu-latest
     permissions:

@@ -79,7 +79,7 @@ Hier ein Blick auf das ioBroker.backitup User Interface:
 
 Weiterführende Informationen: 
 
-* [iobroker backup command (ioBroker Doku)](https://www.iobroker.net/docu/index-98.htm?page_id=3971&lang=de#iobroker_backup)
+* [iobroker backup command (ioBroker Doku)](https://github.com/ioBroker/ioBroker.docs/blob/master/docs/de/config/cli.md#iobroker-backup)
 * [ioBroker Backitup-Adapter (GitHub)](https://github.com/simatec/ioBroker.backitup)
 
 ###### Vorteile
@@ -88,7 +88,7 @@ Diese Methode weist ebenfalls ihre eigenen Vorzüge auf:
 
 * **Backups sind relativ klein:** Da nur die notwendigsten Dateien und Konfigurationsdaten gesichert werden, sind die resultierenden Backups vergleichsweise kompakt.
 
-* **Automatisierung direkt aus ioBroker heraus möglich (Backitup-Adapter):** Durch die Nutzung des [ioBroker.backitup-Adapters](https://www.iobroker.net/docu/index-98.htm?page_id=3971&lang=de#iobroker_backup) kann die Erstellung der Backups direkt aus der ioBroker-Oberfläche automatisiert werden.
+* **Automatisierung direkt aus ioBroker heraus möglich (Backitup-Adapter):** Durch die Nutzung des [ioBroker.backitup-Adapters](https://github.com/simatec/ioBroker.backitup/blob/master/docs/de/backitup.md) kann die Erstellung der Backups direkt aus der ioBroker-Oberfläche automatisiert werden.
 
 * **Erstellung des Backups während des Betriebs möglich:** Die Sicherung der Konfiguration kann während des laufenden Betriebs erfolgen, ohne dass der ioBroker-Container gestoppt werden muss.
 
@@ -141,7 +141,7 @@ Lass uns nun zu den Updates innerhalb der ioBroker-Software übergehen. Da die A
 
 {{< image src="/img/posts/2023-03-31/02_adapter_updates.png" alt="ioBroker Adapter Updates" width="100%" >}}
 
-Alternativ gibt es aber natürlich auch die Möglichkeit [Adapter über die Kommandozeile zu installieren](https://www.iobroker.net/docu/index-98.htm?page_id=3971&lang=de#iobroker_add_adapterName).  
+Alternativ gibt es aber natürlich auch die Möglichkeit [Adapter über die Kommandozeile zu installieren](https://github.com/ioBroker/ioBroker.docs/blob/master/docs/de/config/cli.md#iobroker-add-adaptername).
 
 ### ioBroker Core Updates
 

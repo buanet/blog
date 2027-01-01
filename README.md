@@ -27,3 +27,23 @@ Für einen frischen Build ein leeres Zielverzeichnis mit `--destination` angeben
 
 Bei einem Theme-Update die Datei `layouts/posts/single.html` mit der
 Theme-Vorlage vergleichen. Sie bindet zusätzlich die Autorenbox ein.
+
+## Links prüfen
+
+Für die lokale Prüfung mit Python 3.9 oder neuer und curl:
+
+```sh
+ziel=$(mktemp -d)
+hugo --minify --panicOnWarning --destination "$ziel" &&
+  python3 scripts/check_links.py "$ziel" --external
+```
+
+Ohne `--external` prüft das Skript nur lokale Ziele und Sprungmarken im
+erzeugten HTML. Fehlende Ziele stoppen den Build vor der Veröffentlichung.
+
+Dienstags um 05:23 UTC prüft GitHub Actions zusätzlich externe HTTP-Links.
+Der Lauf lässt sich unter „Hugo auf GitHub Pages“ mit der Option
+„Externe Links prüfen, ohne zu veröffentlichen“ manuell starten.
+HTTP 404 und 410 lassen die Prüfung fehlschlagen. Andere Fehler wie
+Zeitüberschreitungen oder Zugriffssperren erscheinen zur manuellen Prüfung
+im Protokoll. Externe Sprungmarken werden nicht geprüft.
