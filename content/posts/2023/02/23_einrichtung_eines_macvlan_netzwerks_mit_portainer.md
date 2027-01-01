@@ -6,6 +6,7 @@ summary: 'In machen Fällen benötigt ein Docker Container mehr Zugriff auf das 
 date: 2023-02-23T22:31:15+01:00
 lastmod: ''
 draft: false
+aliases: [/posts/2023/02/23_einrichtung_eines_macvlan_netzwerks_über_portainer/]
 featuredImage: /img/posts/2023-02-23/header.png
 
 tags: []

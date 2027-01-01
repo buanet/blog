@@ -1,13 +1,9 @@
 baseURL: https://blog.buanet.de/
-languageCode: de
+locale: de
 languageName: Deutsch
 defaultContentLanguage: de
 title: blog.buanet.de
 theme: LoveIt
-author:
-  name: André (buanet)
-  email: ''
-  link: ''
 menu:
   main:
     - weight: 1
@@ -41,6 +37,8 @@ markup:
 enableEmoji: true
 enableRobotsTXT: true
 params:
+  author:
+    name: André (buanet)
   defaultTheme: auto
   gitRepo: https://github.com/buanet/blog
   title: blog.buanet.de
@@ -68,7 +66,7 @@ params:
     rss: 10
     profile:
       enable: true
-      avatarURL: '/img/andre.jpg' 
+      avatarURL: '/img/andre_v2.png'
 #      title: blog.buanet.de
       subtitle: Ein Blog über Smarthome mit Docker.
       typeit: false
@@ -85,18 +83,14 @@ params:
     paypal: buanet
     xing: Andre_Germann3
   page:
-    share:
-      enable: true
-      Twitter: true
-      Facebook: true
-      Reddit: true
-      HackerNews: false
-      Line: false
-      Weibo: false
+    library:
+      css: [css/lightbox.css]
+      js: [js/lightbox.js]
+    share: [X, Facebook, Reddit]
     comment:
+      type: utterances
       enable: true
       utterances:
-        enable: true
         repo: buanet/blog
         issueTerm: title
         label: 'website comment'
@@ -110,6 +104,6 @@ params:
       link: ''
   search:
     enable: true
-    type: 'lunr'
+    type: 'fuse'
 outputs:
   home: [HTML, RSS, JSON]

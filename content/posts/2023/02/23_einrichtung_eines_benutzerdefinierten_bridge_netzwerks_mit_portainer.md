@@ -6,6 +6,7 @@ summary: 'Wer mehrere Docker Container über das Standard-Netzwerk "bridge" verb
 date: 2023-02-23T20:49:17+01:00
 lastmod: ''
 draft: false
+aliases: [/posts/2023/02/23_einrichtung_eines_benutzerdefinierten_bridge_netzwerks_über_portainer/]
 featuredImage: /img/posts/2023-02-23/header.png
 
 tags: []
