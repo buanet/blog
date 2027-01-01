@@ -70,7 +70,7 @@ params:
 #      title: blog.buanet.de
       subtitle: Ein Blog über Smarthome mit Docker.
       typeit: false
-      social: true
+      social: [discord, github, telegram, xing, paypal]
 #      disclaimer: 'I would love to change the world, but they wont give me the source code...'
     posts:
       enable: true
@@ -79,7 +79,6 @@ params:
     github: buanet
     discord: '591003148542279690'
     telegram: buanet
-    twitter: buanetde
     paypal: buanet
     xing: Andre_Germann3
   page:
